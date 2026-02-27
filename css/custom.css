@@ -1,0 +1,44 @@
+body {
+  background-color: #faebd7db;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.todo-container {
+  width: 400px;
+  padding: 20px;
+  background: #696868d2;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+input,
+button {
+  padding: 10px 40px;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+.task-container {
+  color: #fff;
+  margin-top: 20px;
+}
+
+.task-container .add-task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  padding: 5px;
+  margin-bottom: 5px;
+}
+
+.completed-task {
+  text-decoration: line-through;
+}
