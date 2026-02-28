@@ -15,6 +15,28 @@ body {
   border-radius: 8px;
 }
 
+.section-header {
+  text-align: center;
+  color: #fff;
+}
+
+.alert-message {
+  text-align: center;
+  width: fit-content;
+  padding: 10px;
+  margin: 10px auto;
+}
+
+.add-message {
+  color: #008000;
+  background-color: #fff;
+}
+
+.remove-message {
+  color: #ff0000;
+  background-color: #fff;
+}
+
 input,
 button {
   padding: 10px 40px;
